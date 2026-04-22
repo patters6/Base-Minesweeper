@@ -6,8 +6,8 @@
 import { WagmiProvider, useAccount, useConnect, useDisconnect } from 'wagmi';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { base } from 'wagmi/chains';
-import { config } from './config/wagmi.ts';
-import { Minesweeper } from './components/Minesweeper.tsx';
+import { config } from './config/wagmi';
+import { Minesweeper } from './components/Minesweeper';
 import { motion } from 'motion/react';
 import { Wallet, LogOut, Shield } from 'lucide-react';
 
